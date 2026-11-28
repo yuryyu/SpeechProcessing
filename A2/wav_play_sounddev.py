@@ -8,11 +8,11 @@ PLATFORM = sys.platform
 OS_NAME = platform.system()
 print(f"Running on: {OS_NAME} ({PLATFORM})")
 
-filename = 'output_one.wav'
+filename = 'output_ee.wav'
 AMP = 2  # Amplify data - increase Volume of sound
 # Extract data and sampling rate from file
 data, fs = sf.read(filename, dtype='float32')
-plot_enable = True
+plot_enable = False
 if plot_enable:
     import matplotlib.pyplot as plt
     plt.plot(data)

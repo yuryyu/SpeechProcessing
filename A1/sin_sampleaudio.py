@@ -8,6 +8,7 @@ import numpy as np
 # Platform detection
 PLATFORM = sys.platform
 OS_NAME = platform.system()
+
 print(f"Running on: {OS_NAME} ({PLATFORM})")
 
 # Conditional import for audio library
@@ -20,9 +21,9 @@ except ImportError:
 
 plot_enable = True # False
 
-frequency = 440  # Our played note will be 440 Hz
+frequency = 19000  # Our played note will be 440 Hz
 fs = 44100  # 44100 samples per second
-seconds = 3  # Note duration of 3 seconds
+seconds = 2  # Note duration of 3 seconds
 
 # Generate array with seconds*sample_rate steps, ranging between 0 and seconds
 t = np.linspace(0, seconds, seconds * fs, False)

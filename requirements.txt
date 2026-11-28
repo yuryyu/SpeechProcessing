@@ -13,3 +13,9 @@ pyaudio>=0.2.11
 
 # SimpleAudio - supports Windows, macOS, Linux
 simpleaudio>=1.0.4
+
+# GUI backend for matplotlib (Python install lacks tkinter)
+PyQt6>=6.12.0
+
+# Speech recognition / keyword spotting (A4)
+pocketsphinx>=5.1.1  # 5.x API; older 0.1.x model paths differ

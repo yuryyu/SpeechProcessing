@@ -14,9 +14,9 @@ model_path = get_model_path()
 config = {
     'verbose': False,
     'audio_file': 'A4\\Al_page_13_78_16k.wav',
-    'hmm': get_model_path('en-us'),
-    'lm': get_model_path('en-us.lm.bin'),
-    'dict': get_model_path('cmudict-en-us.dict')
+    'hmm': get_model_path(os.path.join('en-us', 'en-us')),
+    'lm': get_model_path(os.path.join('en-us', 'en-us.lm.bin')),
+    'dict': get_model_path(os.path.join('en-us', 'cmudict-en-us.dict'))
 }
 
 audio = AudioFile(**config)
