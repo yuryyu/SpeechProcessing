@@ -25,6 +25,13 @@ import sys
 import threading
 from typing import Any, Optional
 
+try:
+    import truststore  # use the OS certificate store (needed behind TLS-inspecting proxies)
+
+    truststore.inject_into_ssl()
+except ImportError:
+    pass
+
 from dotenv import load_dotenv
 
 from deepgram import DeepgramClient

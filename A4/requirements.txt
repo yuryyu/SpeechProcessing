@@ -1,0 +1,15 @@
+# A4 - Speech recognition, keyword spotting and text-to-speech
+# Install: pip install -r A4/requirements.txt
+
+# Offline recognition / keyword spotting (audiofile, recognize, livespeech, keywordsearch)
+pocketsphinx>=5.1.1  # 5.x API; older 0.1.x model paths differ
+
+# Microphone capture (livespeech, keywordsearch, deepgram_live)
+sounddevice>=0.4.4
+
+# Deepgram cloud speech-to-text and text-to-speech (deepgram_*.py)
+deepgram-sdk>=7.24.0
+dotenv>=0.9.9  # installs python-dotenv; loads DEEPGRAM_API_KEY from .env
+
+# Use the OS certificate store for HTTPS/WebSocket (needed behind TLS-inspecting proxies)
+truststore>=0.10.5

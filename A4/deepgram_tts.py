@@ -6,6 +6,13 @@ The generate() method returns an Iterator[bytes] that streams audio chunks
 as they arrive from the API, allowing you to process audio incrementally.
 """
 
+try:
+    import truststore  # use the OS certificate store (needed behind TLS-inspecting proxies)
+
+    truststore.inject_into_ssl()
+except ImportError:
+    pass
+
 from dotenv import load_dotenv
 
 load_dotenv()
